@@ -1,0 +1,100 @@
+/* FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+
+    /* BACKGROUND */
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    /* MOTIF */
+    background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 25px 25px;
+
+    color: white;
+    overflow-x: hidden;
+}
+
+/* GLASS CARD (DIBUAT LEBIH TERANG BIAR TEKS HITAM KELIHATAN) */
+.glass {
+    background: rgba(255, 255, 255, 0.25); /* 🔥 lebih terang */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-radius: 20px;
+    padding: 30px;
+
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+    position: relative;
+    z-index: 2;
+}
+
+/* TEXT (DIBUAT HITAM ELEGAN) */
+.glass h1 {
+    color: #111;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.glass p {
+    color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(0,0,0,0.7) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* BUTTON */
+.btn-gradient {
+    background: linear-gradient(45deg, #ff4b2b, #ff416c);
+    border: none;
+    color: white;
+
+    border-radius: 25px;
+    padding: 10px 25px;
+
+    transition: 0.3s;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4);
+}
+
+/* INPUT & SELECT (FORM JUGA HITAM) */
+input, select {
+    border-radius: 10px !important;
+    color: black !important;
+}
+
+/* LABEL FORM */
+.form-label {
+    color: black;
+    font-weight: 500;
+}
+
+/* RESULT BOX */
+.result {
+    background: rgba(255,255,255,0.95);
+    color: black;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* JUDUL FORM */
+h3 {
+    font-weight: 700;
+    color: black;
+}
+
+/* PARAGRAF GLOBAL */
+p {
+    color: #ccc;
+}

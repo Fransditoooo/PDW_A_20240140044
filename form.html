@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark shadow">
+    <div class="container">
+        <span class="navbar-brand">📝 Form Biodata</span>
+    </div>
+</nav>
+
+<div class="container mt-5">
+<div class="row justify-content-center">
+<div class="col-md-6">
+
+<div class="glass">
+
+<h3 class="text-center mb-4">Isi Data</h3>
+
+<form>
+
+<!-- TEXT INPUT -->
+<input type="text" id="nama" class="form-control mb-3" placeholder="Nama">
+
+<input type="number" id="umur" class="form-control mb-3" placeholder="Umur">
+
+<!-- RADIO -->
+<label class="form-label">Jenis Kelamin</label>
+<select id="jk" class="form-select mb-3">
+    <option selected disabled>Pilih jenis kelamin</option>
+    <option>Laki-laki</option>
+    <option>Perempuan</option>
+</select>
+
+<br><br>
+
+<!-- DROPDOWN -->
+<!-- TEMPAT TINGGAL -->
+<label class="form-label">Tempat Tinggal</label>
+<select id="kota" class="form-select mb-3">
+    <option selected disabled>Pilih kota</option>
+    <option>Yogyakarta</option>
+    <option>Jakarta</option>
+    <option>Bandung</option>
+    <option>Surabaya</option>
+</select>
+
+<!-- CHECKBOX -->
+<label class="form-label">Hobi</label>
+<select id="hobi" class="form-select mb-3">
+    <option selected disabled>Pilih hobi</option>
+    <option>Game</option>
+    <option>Ngoding</option>
+    <option>Olahraga</option>
+</select>
+
+<br><br>
+
+<!-- BUTTON -->
+<button type="button" onclick="showData()" class="btn btn-gradient w-100">
+    Kirim
+</button>
+
+</form>
+
+<!-- HASIL -->
+<div class="result mt-4">
+    <h5>Hasil:</h5>
+    <p id="hasil"></p>
+</div>
+
+<a href="index.html" class="btn btn-outline-light mt-3 w-100">⬅ Kembali</a>
+
+</div>
+</div>
+</div>
+</div>
+
+<script>
+function showData(){
+let nama = document.getElementById("nama").value;
+let umur = document.getElementById("umur").value;
+
+let jk = document.getElementById("jk").value;
+let kota = document.getElementById("kota").value;
+
+// HOBI MULTIPLE
+let hobiSelect = document.getElementById("hobi");
+let hobi = Array.from(hobiSelect.selectedOptions).map(x => x.value);
+
+document.getElementById("hasil").innerHTML =
+`Nama: ${nama}<br>
+Umur: ${umur}<br>
+JK: ${jk}<br>
+Tempat Tinggal: ${kota}<br>
+Hobi: ${hobi.join(", ")}`;
+}
+</script>
+
+document.getElementById("hasil").innerHTML =
+`Nama: ${nama}<br>
+Umur: ${umur}<br>
+JK: ${jk}<br>
+Kota: ${kota}<br>
+Hobi: ${hobi.join(", ")}`;
+}
+</script>
+
+</body>
+</html>
